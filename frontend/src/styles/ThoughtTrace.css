@@ -1,0 +1,97 @@
+.thought-trace {
+  background: #1a1a2e;
+  border-radius: 8px;
+  border: 1px solid #2a2a3e;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.thought-header {
+  padding: 16px;
+  border-bottom: 1px solid #2a2a3e;
+}
+
+.thought-header h3 {
+  margin: 0;
+  color: #e0e0e0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.thoughts-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.no-thoughts {
+  padding: 32px 16px;
+  text-align: center;
+  color: #707080;
+  font-size: 14px;
+}
+
+.thought-item {
+  background: #161625;
+  border-left: 3px solid #ff00ff;
+  padding: 12px;
+  border-radius: 4px;
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.thought-step {
+  font-size: 10px;
+  color: #ff00ff;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+  letter-spacing: 0.5px;
+}
+
+.thought-content {
+  font-size: 13px;
+  color: #e0e0e0;
+  line-height: 1.5;
+  word-wrap: break-word;
+}
+
+.thought-time {
+  font-size: 11px;
+  color: #707080;
+  margin-top: 8px;
+  font-family: monospace;
+}
+
+/* Scrollbar styling */
+.thoughts-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.thoughts-list::-webkit-scrollbar-track {
+  background: #1a1a2e;
+}
+
+.thoughts-list::-webkit-scrollbar-thumb {
+  background: #3a3a4e;
+  border-radius: 3px;
+}
+
+.thoughts-list::-webkit-scrollbar-thumb:hover {
+  background: #4a4a5e;
+}
